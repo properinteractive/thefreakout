@@ -1,0 +1,27 @@
+@charset "UTF-8";
+
+html {
+  background-color: #000;
+}
+
+body > main {
+  padding: 0;
+}
+
+header {
+  width: 100%;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+main {
+  font-size: medium;
+  text-align: center;
+}
+
+.banner {
+  display: block;
+  margin: auto;
+  max-height: 740px;
+  padding-bottom: 2vh;
+}
