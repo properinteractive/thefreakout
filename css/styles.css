@@ -2,32 +2,63 @@
 
 html {
   background-color: #000;
+  font-family: system-ui, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell,
+    Helvetica, Arial, "Helvetica Neue", sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.5rem;
+}
+
+body {
+  width: 100%;
+  margin: 0;
+  color: white;
+}
+
+body > header {
+  display: flex;
+  justify-content: right;
+  max-width: 840px;
+  margin-right: auto;
+  margin-left: auto;
 }
 
 body > main {
+  display: block;
   padding: 0;
+  max-width: 960px;
+  margin-right: auto;
+  margin-left: auto;
 }
 
-header {
-  width: 100%;
-  text-align: center;
-  text-transform: uppercase;
+button {
+  border: 0;
+  background: transparent;
 }
 
-main {
-  font-size: medium;
-  text-align: center;
+button:hover {
+  cursor: pointer;
+}
+
+body a.contact {
+  margin-right: 1rem;
+  color: white;
+  text-decoration: none;
 }
 
 .banner {
   display: block;
   margin: auto;
-  max-height: 740px;
-  padding-bottom: 2vh;
+  max-height: 640px;
 }
 
 .all-caps {
   text-transform: uppercase;
+}
+
+.summary {
+  padding: 1rem;
 }
 
 .sr-only:not(:focus):not(:active) {
