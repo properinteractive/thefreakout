@@ -32,6 +32,12 @@ body > main {
   margin-left: auto;
 }
 
+.buttons {
+  display: block;
+  max-width: 200px;
+  margin: auto;
+}
+
 button {
   border: 0;
   background: transparent;
@@ -59,20 +65,6 @@ body a.contact {
 
 .summary {
   padding: 1rem;
-}
-
-.sr-only:not(:focus):not(:active) {
-  clip: rect(0 0 0 0);
-  clip-path: inset(50%);
-  height: 1px;
-  overflow: hidden;
-  position: absolute;
-  white-space: nowrap;
-  width: 1px;
-}
-
-.all-caps {
-  text-transform: uppercase;
 }
 
 .sr-only:not(:focus):not(:active) {
