@@ -24,7 +24,8 @@ body > header {
   margin-left: auto;
 }
 
-body > main {
+body > main,
+body > footer {
   display: block;
   padding: 0;
   max-width: 960px;
@@ -59,12 +60,27 @@ body a.contact {
   max-height: 640px;
 }
 
-.all-caps {
-  text-transform: uppercase;
-}
-
 .summary {
   padding: 1rem;
+}
+
+.social {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.social a {
+  padding: 1rem;
+}
+
+.social img {
+  width: 20px;
+  height: 20px;
+}
+
+.all-caps {
+  text-transform: uppercase;
 }
 
 .sr-only:not(:focus):not(:active) {
