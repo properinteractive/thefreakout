@@ -1,4 +1,4 @@
-@charset "UTF-8";
+i@charset "UTF-8";
 
 html {
   background-color: #000;
@@ -55,7 +55,7 @@ button:hover {
 body a.contact,
 body a.shout {
   color: white;
-  font-weight: bold;
+  font-weight: 800;
   text-decoration: none;
 }
 
