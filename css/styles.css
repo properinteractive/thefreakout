@@ -19,7 +19,7 @@ body {
 body > header {
   display: flex;
   justify-content: right;
-  max-width: 840px;
+  max-width: 820px;
   margin-right: auto;
   margin-left: auto;
 }
@@ -28,7 +28,7 @@ body > main,
 body > footer {
   display: block;
   padding: 0;
-  max-width: 960px;
+  max-width: 980px;
   margin-right: auto;
   margin-left: auto;
 }
@@ -48,9 +48,19 @@ button:hover {
   cursor: pointer;
 }
 
-body a.contact {
+body > footer {
+  text-align: center;
+}
+
+body a.contact,
+body a.shout {
   color: white;
+  font-weight: 600;
   text-decoration: none;
+}
+
+body a.shout {
+  padding-bottom: 2rem;
 }
 
 .separator {
