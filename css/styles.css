@@ -1,0 +1,108 @@
+@charset "UTF-8";
+
+html {
+  background-color: #000;
+  font-family: system-ui, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell,
+    Helvetica, Arial, "Helvetica Neue", sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.5rem;
+}
+
+body {
+  width: 100%;
+  margin: 0;
+  color: white;
+}
+
+body > header {
+  display: flex;
+  justify-content: right;
+  max-width: 820px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+body > main,
+body > footer {
+  display: block;
+  padding: 0;
+  max-width: 980px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.buttons {
+  display: block;
+  width: 160px;
+  margin: auto;
+}
+
+button {
+  border: 0;
+  background: transparent;
+}
+
+button:hover {
+  cursor: pointer;
+}
+
+body > footer {
+  text-align: center;
+}
+
+body a.contact,
+body a.shout {
+  color: white;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+body a.shout {
+  padding-bottom: 2rem;
+}
+
+.separator {
+  padding: 0 1rem;
+}
+
+.banner {
+  display: block;
+  margin: auto;
+  max-height: 640px;
+}
+
+.summary {
+  padding: 1rem 1rem 0 1rem;
+  text-align: center;
+}
+
+.social {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.social a {
+  padding: 0 1rem 1rem 1rem;
+}
+
+.social img {
+  width: 20px;
+  height: 20px;
+}
+
+.all-caps {
+  text-transform: uppercase;
+}
+
+.sr-only:not(:focus):not(:active) {
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  height: 1px;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
