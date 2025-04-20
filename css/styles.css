@@ -33,6 +33,10 @@ body > footer {
   margin-left: auto;
 }
 
+body > footer {
+  text-align: center;
+}
+
 .buttons {
   display: block;
   width: 160px;
