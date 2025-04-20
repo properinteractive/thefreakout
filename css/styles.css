@@ -48,7 +48,8 @@ button:hover {
   cursor: pointer;
 }
 
-body a.contact {
+body a.contact,
+body a.shout {
   color: white;
   text-decoration: none;
 }
