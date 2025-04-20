@@ -54,9 +54,13 @@ body > footer {
 
 body a.contact,
 body a.shout {
-  color: white;
+  color: #fff;
   font-weight: 600;
   text-decoration: none;
+}
+
+body a.shout {
+  color: #d1212a;
 }
 
 body a.shout {
