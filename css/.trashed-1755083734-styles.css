@@ -19,7 +19,7 @@ body {
 body > header {
   display: flex;
   justify-content: right;
-  max-width: 820px;
+  max-width: 52rem;
   margin-right: auto;
   margin-left: auto;
 }
@@ -28,39 +28,25 @@ body > main,
 body > footer {
   display: block;
   padding: 0;
-  max-width: 980px;
+  max-width: 62rem;
   margin-right: auto;
   margin-left: auto;
-}
-
-.buttons {
-  display: block;
-  width: 160px;
-  margin: auto;
-}
-
-button {
-  border: 0;
-  background: transparent;
-}
-
-button:hover {
-  cursor: pointer;
 }
 
 body > footer {
   text-align: center;
 }
 
-body a.contact,
-body a.shout {
-  color: white;
+body a.contact {
+  color: #fff;
   font-weight: 600;
   text-decoration: none;
 }
 
 body a.shout {
+  color: #d1212a;
   padding-bottom: 2rem;
+  text decoration: none;
 }
 
 .separator {
@@ -70,7 +56,7 @@ body a.shout {
 .banner {
   display: block;
   margin: auto;
-  max-height: 640px;
+  max-height: 40rem;
 }
 
 .summary {
@@ -82,15 +68,16 @@ body a.shout {
   display: flex;
   justify-content: center;
   width: 100%;
+  padding-top: 0.5rem;
 }
 
 .social a {
-  padding: 0 1rem 1rem 1rem;
+  padding: 0 1.25rem 1rem 1.25rem;
 }
 
 .social img {
-  width: 20px;
-  height: 20px;
+  width: 2rem;
+  height: 2rem;
 }
 
 .all-caps {
