@@ -43,10 +43,14 @@ body a.contact {
   text-decoration: none;
 }
 
+body a.contact button {
+  background-color: #d1212a;
+}
+
 body a.shout {
   color: #d1212a;
   padding-bottom: 2rem;
-  text decoration: none;
+  text-decoration: none;
 }
 
 .separator {
