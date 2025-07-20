@@ -1,9 +1,17 @@
 @charset "UTF-8";
 
+:root,
+:host {
+  --pico-primary: #d1212a;
+  --pico-primary-hover: #942d0d;
+  --pico-primary-background: #d1212a;
+  --pico-primary-hover-background: #942d0d;
+  --pico-border-width: 0;
+  --pico-block-spacing-vertical: 0.5rem;
+}
+
 html {
   background-color: #000;
-  font-family: system-ui, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell,
-    Helvetica, Arial, "Helvetica Neue", sans-serif;
   font-size: 1rem;
   font-weight: 400;
   font-style: normal;
@@ -13,44 +21,45 @@ html {
 body {
   width: 100%;
   margin: 0;
-  color: white;
+  font-weight: 400;
 }
 
-body > header {
+header {
   display: flex;
   justify-content: right;
   max-width: 52rem;
-  margin-right: auto;
-  margin-left: auto;
+  margin: 0.5rem auto;
 }
 
-body > main,
-body > footer {
-  display: block;
-  padding: 0;
+main {
+  padding-block: var(--pico-block-spacing-vertical);
   max-width: 62rem;
   margin-right: auto;
   margin-left: auto;
 }
 
-body > footer {
+footer {
+  padding-block: var(--pico-block-spacing-vertical);
+  margin-bottom: 1rem;
   text-align: center;
+  margin: auto
 }
 
-body a.contact {
+a {
+  text-decoration: none;
+}
+
+header [role="button"] {
+  font-weight: 500;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.75rem;
+}
+
+em {
   color: #fff;
-  font-weight: 600;
-  text-decoration: none;
-}
-
-body a.contact button {
-  background-color: #d1212a;
-}
-
-body a.shout {
-  color: #d1212a;
-  padding-bottom: 2rem;
-  text-decoration: none;
+  font-weight: 800;
+  font-style: normal;
+  text-transform: uppercase;
 }
 
 .separator {
@@ -64,7 +73,8 @@ body a.shout {
 }
 
 .summary {
-  padding: 1rem 1rem 0 1rem;
+  max-width: 800px;
+  margin: 1rem auto;
   text-align: center;
 }
 
@@ -84,10 +94,6 @@ body a.shout {
   height: 2rem;
 }
 
-.all-caps {
-  text-transform: uppercase;
-}
-
 .sr-only:not(:focus):not(:active) {
   clip: rect(0 0 0 0);
   clip-path: inset(50%);
@@ -96,4 +102,4 @@ body a.shout {
   position: absolute;
   white-space: nowrap;
   width: 1px;
-}
+} 
