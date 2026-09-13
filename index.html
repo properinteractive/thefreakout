@@ -15,7 +15,7 @@
     gtag("js", new Date());
     gtag("config", "G-E2GGHEXCNR");
 </script>
-<script src="./support.js"></script>
+<script src="./assets/js/support.js"></script>
 </head>
 <body>
 <x-dc>
@@ -26,28 +26,24 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=Archivo+Black&display=swap" rel="stylesheet" />
 <link href="https://fonts.googleapis.com/css2?family=Krona+One&display=swap" rel="stylesheet">
-<style>
-  body { margin: 0; background: var(--color-bg); }
-  a { color: var(--color-accent); text-decoration: none; }
-  a:hover { color: var(--color-accent-600); }
-</style>
+<link rel="stylesheet" href="./assets/css/site.css" />
 </helmet>
-<div style="margin: 0 auto; max-width: 900px; height: 1140px; position: relative; overflow: auto; background: var(--color-bg); font-family: var(--font-body); color: var(--color-text);">
+<div class="poster" style="margin: 0 auto; max-width: 900px; height: 1140px; position: relative; overflow: auto; background: var(--color-bg); font-family: var(--font-body); color: var(--color-text);">
 
   <div style="position: absolute; inset: 0; background-image: repeating-linear-gradient(58deg, rgba(32,30,29,0.05) 0px, rgba(32,30,29,0.05) 1px, transparent 1px, transparent 7px); pointer-events: none;"></div>
 
-  <div style="position: absolute; inset: 0; display: flex; flex-direction: column; padding: 0; box-sizing: border-box;">
+  <div class="poster-body" style="position: absolute; inset: 0; display: flex; flex-direction: column; padding: 0; box-sizing: border-box;">
 
     <div style="background: var(--color-text); color: var(--color-bg); padding: 16px 22px; display: flex; justify-content: space-between; align-items: baseline; font-family: var(--font-heading); font-weight: 900; font-size: 27px; letter-spacing: 0.09em;">
       <span>ALL&nbsp;VINTAGE&nbsp;VINYL</span>
       <span>MOD&nbsp;NIGHT</span>
     </div>
 
-    <div style="display: flex; flex-direction: row; justify-content: space-between; align-content: center; height: 360px;">
+    <div class="row-hero" style="display: flex; flex-direction: row; justify-content: space-between; align-content: center; height: 360px;">
       <div style="display: flex;">
         <img src="assets/the-freakout-logo.png" alt="The Freakout" style="margin-left: 20px; display: block; height: 360px; width: auto;" />
       </div>
-      <div style="display: flex; padding: 40px">
+      <div class="dates" style="display: flex; padding: 40px">
       <div style="font-family: var(--font-heading); font-weight: 900; text-transform: uppercase;">
         <div style="font-size: 30px; letter-spacing: 0.14em; margin-bottom: 14px;">FRIDAY</div>
         <div style="display: flex; flex-direction: column; gap: 6px; font-size: 52px; line-height: 1; letter-spacing: -0.01em;">
@@ -61,13 +57,13 @@
 
     <div style="height: 3px; background: var(--color-text); "></div>
 
-    <div style="display: flex; justify-content: space-between; align-items: flex-end; padding: 18px 40px;">
+    <div class="row-venue" style="display: flex; justify-content: space-between; align-items: flex-end; padding: 18px 40px;">
        <div style="font-family: var(--font-heading); font-weight: 900; text-transform: uppercase;">
         <div style="font-size: 25px; letter-spacing: 0.16em; color: #0b4da2;">Every Month At</div>
         <div style="font-size: 52px; letter-spacing: -0.01em; line-height: 1.05; margin-top: 6px;">The Starlite</div>
         <div style="font-size: 28px; letter-spacing: 0.1em; margin-top: 4px;">Tulsa, OK</div>
       </div>
-      <div style="text-align: right; font-family: var(--font-heading); font-weight: 900; font-size: 34px; line-height: 1.28; letter-spacing: 0.04em; text-transform: uppercase;">
+      <div class="times" style="text-align: right; font-family: var(--font-heading); font-weight: 900; font-size: 34px; line-height: 1.28; letter-spacing: 0.04em; text-transform: uppercase;">
         <div>10 PM to 2AM</div>
         <div>$5 &nbsp;·&nbsp; 21+</div>
       </div>
@@ -75,13 +71,13 @@
 
     <div style="height: 3px; background: var(--color-text);"></div>
 
-    <div style="background: #FFFFFF; display: flex; flex-direction: column; gap: 18px; align-items: flex-start;">
+    <div class="row-genres" style="background: #FFFFFF; display: flex; flex-direction: column; gap: 18px; align-items: flex-start;">
       <div style="color: #0b4da2; font-family: var(--font-body); font-weight: 900; font-size: 48px; letter-spacing: 0.03em; text-transform: uppercase;  margin: 0 0 0 200px; padding: 24px 18px 8px;">Motown</div>
       <div style="background: var(--color-text); color: var(--color-bg); font-family: var(--font-heading); font-weight: 900; font-size: 46px; letter-spacing: 0.05em; padding: 4px 18px; text-transform: uppercase;">British Invasion</div>
       <div style="color: #d9232e; font-family: var(--font-body); font-weight: 600; font-size: 44px; letter-spacing: 0.03em; text-transform: uppercase; margin: 8px 0 0 80px; padding: 4px 18px;">Garage Rock</div>
       <div style="background: #0b4da2; color: var(--color-bg); font-family: var(--font-heading); font-weight: 900; font-size: 52px; letter-spacing: 0.1em; padding: 4px 18px; text-transform: uppercase; margin-left: 52px;">Vintage Soul</div>
       <div style="color: var(--color-text); font-family: var(--font-heading); font-weight: 900; font-size: 52px; letter-spacing: 0.05em; margin-left: 350px; padding: 4px 18px; text-transform: uppercase;">Ska</div>
-      <div style="position: absolute; right: 0; bottom: 70px; width: auto; height: 460px; overflow: hidden; background: var(--color-bg);">
+      <div class="row-genres-photo" style="position: absolute; right: 0; bottom: 70px; width: auto; height: 460px; overflow: hidden; background: var(--color-bg);">
         <img src="assets/the-who.jpg" alt="Mods, London" style="display: block; height: 100%; width: 100%; object-fit: cover; object-position: 36% 40%; transform-origin: 30% 34%; filter: grayscale(1) brightness(1.05) contrast(340%);" />
          <div style="position: absolute; inset: 0; background: #0b4da2; mix-blend-mode: lighten; pointer-events: none;"></div>
       <div style="position: absolute; inset: 0; background-image: radial-gradient(circle, rgba(242,237,227,0.85) 1.2px, transparent 1.3px); background-size: 7px 7px; mix-blend-mode: screen; opacity: 0.5; pointer-events: none;"></div></div>
@@ -89,7 +85,7 @@
 
     <div style="flex: 1;"></div>
 
-  <div style="position: absolute; left: 0; right: 0; bottom: 0; background: #000000; color: var(--color-bg); font-family: var(--font-heading); font-weight: 900; font-size: 24px; letter-spacing: 0.1em; padding: 20px 40px; display: flex; justify-content: end; align-items: center; box-sizing: border-box;">
+  <div class="site-footer" style="position: absolute; left: 0; right: 0; bottom: 0; background: #000000; color: var(--color-bg); font-family: var(--font-heading); font-weight: 900; font-size: 24px; letter-spacing: 0.1em; padding: 20px 40px; display: flex; justify-content: end; align-items: center; box-sizing: border-box;">
     <a href="https://www.instagram.com/thefreakout.party/" style="color: var(--color-bg); display: flex; align-items: center; gap: 6px;">
       <span style="font-size: 18px; padding-right: 10px;">instagram: </span>
       <span>@thefreakout.party</span>

@@ -1,0 +1,73 @@
+body { margin: 0; background: var(--color-bg); }
+a { color: var(--color-accent); text-decoration: none; }
+a:hover { color: var(--color-accent-600); }
+
+/* Responsive collapse for mobile: the poster is designed at 900x1140.
+   Below 640px we stop enforcing the fixed height and let content stack,
+   scaling type down and switching side-by-side rows to a column. */
+@media (max-width: 640px) {
+  .poster {
+    height: auto !important;
+    max-height: none !important;
+  }
+
+  .poster-body {
+    position: static !important;
+    display: flex !important;
+    flex-direction: column !important;
+  }
+
+  .row-hero {
+    height: auto !important;
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+
+  .row-hero img {
+    margin: 16px auto 0 !important;
+    height: 220px !important;
+  }
+
+  .row-hero .dates {
+    padding: 20px !important;
+  }
+
+  .row-venue {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 10px;
+  }
+
+  .row-venue .times {
+    text-align: left !important;
+  }
+
+  .row-genres > div:not(.row-genres-photo) {
+    margin-left: 16px !important;
+    font-size: 32px !important;
+  }
+
+  .row-genres-photo {
+    position: static !important;
+    width: 100% !important;
+    height: 220px !important;
+  }
+
+  .site-footer {
+    position: static !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 8px;
+    padding: 16px 20px !important;
+  }
+}
+
+@media (max-width: 400px) {
+  .row-hero .dates div[style*="font-size: 52px"] {
+    font-size: 38px !important;
+  }
+
+  .row-venue div[style*="font-size: 52px"] {
+    font-size: 38px !important;
+  }
+}
