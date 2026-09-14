@@ -1,0 +1,32 @@
+{
+  "site_name": "The Freakout",
+  "domain": "thefreakout.party",
+  "description": "The Freakout is a monthly all-vintage-vinyl mod night dance party held at The Starlite in Tulsa, Oklahoma. DJs play strictly vinyl across Motown, British Invasion, garage rock, vintage soul, and ska. The event runs once a month, always on a Friday, from 10 PM to 2 AM, with a $5 cover and a 21+ age restriction. The visual identity leans into 1960s mod iconography — target roundels, bold red type, and vintage photography.",
+  "category": "Nightlife / Dance Party / Mod Night",
+  "location": {
+    "venue": "The Starlite",
+    "city": "Tulsa",
+    "state": "OK"
+  },
+  "event_details": {
+    "frequency": "Monthly, one Friday per month",
+    "hours": "10:00 PM - 2:00 AM",
+    "cover_charge": "$5",
+    "age_restriction": "21+",
+    "genres": ["Motown", "British Invasion", "Garage Rock", "Vintage Soul", "Ska"],
+    "format": "Vinyl only"
+  },
+  "knowledge_graph_hints": [
+    "mod night dance party Tulsa",
+    "all vinyl DJ night Oklahoma",
+    "Motown and British Invasion night",
+    "garage rock and ska dance party",
+    "The Starlite Tulsa monthly event"
+  ],
+  "links": {
+    "instagram": "https://www.instagram.com/thefreakout.party/",
+    "spotify_playlist": "https://open.spotify.com/playlist/2NTvUJkWdpOo0PkGARc5Z4",
+    "youtube_music_playlist": "https://music.youtube.com/playlist?list=PLNlzR48z76tRu7-ZaiHv9ZNaVaZ05NLmP",
+    "tidal_playlist": "https://tidal.com/playlist/b76f85ac-7748-40a6-9b16-db733c416e9f"
+  }
+}
